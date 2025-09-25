@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Make arrows smaller on mobile */
+.swiper-button-prev,
+.swiper-button-next {
+  color: white !important; 
+}
+
+@media (max-width: 640px) {
+  /* .swiper-button-prev,
+  .swiper-button-next {
+    font-size: 0.5rem !important;
+    color: white !important;
+  } */
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #9ca3af !important;
+  opacity: 0.6;
+  margin: 0 4px;
+  border-radius: 50%;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #1f2937; 
+  opacity: 1;
+}
